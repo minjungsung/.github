@@ -108,9 +108,25 @@
       "auto-merge-enabled": true,
       "projects": [
         {
+          "name": "final_project-python-requirements",
+          "ecosystem": "python-requirements",
+          "path": "final_project",
+          "runtime-version": "3.12",
+          "manifest": "requirements.txt",
+          "timeout-minutes": 15
+        },
+        {
           "name": "midterm-python-requirements",
           "ecosystem": "python-requirements",
           "path": "midterm",
+          "runtime-version": "3.12",
+          "manifest": "requirements.txt",
+          "timeout-minutes": 15
+        },
+        {
+          "name": "module12-python-requirements",
+          "ecosystem": "python-requirements",
+          "path": "module12",
           "runtime-version": "3.12",
           "manifest": "requirements.txt",
           "timeout-minutes": 15
@@ -132,13 +148,29 @@
         ".github/workflows/push-wiki.yml",
         ".github/workflows/release.yml"
       ],
-      "auto-merge-enabled": true,
+      "auto-merge-enabled": false,
       "projects": [
         {
           "name": "github-actions",
           "ecosystem": "github-actions",
           "path": ".",
           "timeout-minutes": 5
+        },
+        {
+          "name": "module12-python-requirements",
+          "ecosystem": "python-requirements",
+          "path": "module12",
+          "runtime-version": "3.12",
+          "manifest": "requirements.txt",
+          "timeout-minutes": 15
+        },
+        {
+          "name": "module13-python-requirements",
+          "ecosystem": "python-requirements",
+          "path": "module13",
+          "runtime-version": "3.12",
+          "manifest": "requirements.txt",
+          "timeout-minutes": 15
         }
       ]
     },
