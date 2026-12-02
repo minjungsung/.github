@@ -13,7 +13,7 @@ jobs:
   validate-dependencies:
     permissions:
       contents: read
-    uses: minjungsung/.github/.github/workflows/dependency-validation.yml@48ea7dbbf740a846200241dd1bee2cd9c60cd078
+    uses: minjungsung/.github/.github/workflows/dependency-validation.yml@786b005e3ad3a3aeaea3c06d79d7bf79446064af
     with:
       pr-author: ${{ github.event.pull_request.user.login || 'policy-push' }}
       projects-json: '[{"name":"workflow-policy","ecosystem":"github-actions","path":".","timeout-minutes":5}]'
