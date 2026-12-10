@@ -171,6 +171,14 @@
           "runtime-version": "3.12",
           "manifest": "requirements.txt",
           "timeout-minutes": 15
+        },
+        {
+          "name": "module14-python-requirements",
+          "ecosystem": "python-requirements",
+          "path": "module14",
+          "runtime-version": "3.12",
+          "manifest": "requirements.txt",
+          "timeout-minutes": 15
         }
       ]
     },
