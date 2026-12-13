@@ -443,7 +443,7 @@
       "name": "pilji",
       "default-branch": "main",
       "deployment-workflows": [
-        ".github/workflows/tag-release-fallback.yml",
+        ".github/workflows/store-release.yml",
         ".github/workflows/tag-release.yml"
       ],
       "auto-merge-enabled": false,
