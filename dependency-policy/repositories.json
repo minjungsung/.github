@@ -183,6 +183,20 @@
       ]
     },
     {
+      "name": "bosong",
+      "default-branch": "main",
+      "deployment-workflows": [],
+      "auto-merge-enabled": true,
+      "projects": [
+        {
+          "name": "github-actions",
+          "ecosystem": "github-actions",
+          "path": ".",
+          "timeout-minutes": 5
+        }
+      ]
+    },
+    {
       "name": "chrome-extension-dracula",
       "default-branch": "main",
       "deployment-workflows": [],
