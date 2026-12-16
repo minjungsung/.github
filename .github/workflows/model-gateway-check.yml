@@ -47,7 +47,7 @@ jobs:
               output.write('MODEL_RELAY_KEY=' + local_key + '\n')
           PYTHON
       - name: Verify cloud model execution without application code
-        uses: openai/codex-action@4aac6da4b686168e147798ca841cf64ff0f027b8
+        uses: openai/codex-action@7c536bb5d85a1862fb9196883f1e73ac7f857114
         with:
           openai-api-key: ${{ env.MODEL_RELAY_KEY }}
           responses-api-endpoint: http://127.0.0.1:8766/responses
