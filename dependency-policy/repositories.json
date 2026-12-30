@@ -603,6 +603,23 @@
           "timeout-minutes": 15
         }
       ]
+    },
+    {
+      "name": "sookmyung-academy",
+      "default-branch": "main",
+      "deployment-workflows": [],
+      "auto-merge-enabled": true,
+      "projects": [
+        {
+          "name": "tools-npm-node",
+          "ecosystem": "npm",
+          "path": "tools/npm",
+          "runtime-version": "24",
+          "manifest": "package.json",
+          "lockfile": "package-lock.json",
+          "timeout-minutes": 15
+        }
+      ]
     }
   ]
 }
