@@ -347,27 +347,6 @@
       ]
     },
     {
-      "name": "medium",
-      "default-branch": "main",
-      "deployment-workflows": [
-        ".github/workflows/daily_publish.yml",
-        ".github/workflows/deploy_pages.yml",
-        ".github/workflows/push-wiki.yml",
-        ".github/workflows/release.yml"
-      ],
-      "auto-merge-enabled": true,
-      "projects": [
-        {
-          "name": "root-python-requirements",
-          "ecosystem": "python-requirements",
-          "path": ".",
-          "runtime-version": "3.11",
-          "manifest": "requirements.txt",
-          "timeout-minutes": 15
-        }
-      ]
-    },
-    {
       "name": "minjungsung",
       "default-branch": "main",
       "deployment-workflows": [
